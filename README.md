@@ -26,7 +26,7 @@ pio run --target upload
 pio run --target uploadfs
 ```
 
-## 文件
+## 文件 
 
 - [產品需求文件](doc/PRD.md) - 功能說明與使用流程
 - [開發計畫](doc/development_plan.md) - 開發階段與技術架構
